@@ -29,6 +29,12 @@
    "logo": "/photos/brands/roots.png",
    "url": "https://www.roots-terapije.si/",
    "colors": "mono"
+  },
+  {
+   "name": "PGD Ljubljana-Trnovo",
+   "logo": "/photos/brands/pgd-ljubljana-trnovo.png",
+   "url": "https://www.gasilcitrnovo.si/",
+   "colors": "mono"
   }
  ]
 }
