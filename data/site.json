@@ -2,6 +2,13 @@
   "items": [
     {
       "kind": "image",
+      "src": "/photos/_DSC6972.webp",
+      "cat": "sports",
+      "title": "",
+      "cover": false
+    },
+    {
+      "kind": "image",
       "src": "/photos/_DSF0149.webp",
       "cat": "sports",
       "title": "",
