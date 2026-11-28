@@ -1,40 +1,46 @@
 {
- "logos": [
-  {
-   "name": "RCN Nepremičnine",
-   "logo": "/photos/brands/rcn-nepremicnine.svg",
-   "url": "https://www.rcn.si/",
-   "colors": "mono"
-  },
-  {
-   "name": "32 Drift Squadron",
-   "logo": "/photos/brands/32-drift-squadron.png",
-   "url": "https://www.driftsquadron.com/",
-   "colors": "mono"
-  },
-  {
-   "name": "Srednja šola za oblikovanje in fotografijo Ljubljana",
-   "logo": "/photos/brands/ssof-oblikovna.png",
-   "url": "https://www.oblikovna.si/",
-   "colors": "mono"
-  },
-  {
-   "name": "Rio Mare",
-   "logo": "/photos/brands/rio-mare.png",
-   "url": "https://www.riomare.si/",
-   "colors": "mono"
-  },
-  {
-   "name": "Roots",
-   "logo": "/photos/brands/roots.png",
-   "url": "https://www.roots-terapije.si/",
-   "colors": "mono"
-  },
-  {
-   "name": "PGD Ljubljana-Trnovo",
-   "logo": "/photos/brands/pgd-ljubljana-trnovo.png",
-   "url": "https://www.gasilcitrnovo.si/",
-   "colors": "mono"
-  }
- ]
+  "logos": [
+    {
+      "name": "RCN Nepremičnine",
+      "logo": "/photos/brands/rcn-nepremicnine.svg",
+      "url": "https://www.rcn.si/",
+      "colors": "mono"
+    },
+    {
+      "name": "32 Drift Squadron",
+      "logo": "/photos/brands/32-drift-squadron.png",
+      "url": "https://www.driftsquadron.com/",
+      "colors": "mono"
+    },
+    {
+      "name": "Srednja šola za oblikovanje in fotografijo Ljubljana",
+      "logo": "/photos/brands/ssof-oblikovna.png",
+      "url": "https://www.oblikovna.si/",
+      "colors": "mono"
+    },
+    {
+      "name": "Rio Mare",
+      "logo": "/photos/brands/rio-mare.png",
+      "url": "https://www.riomare.si/",
+      "colors": "mono"
+    },
+    {
+      "name": "Roots",
+      "logo": "/photos/brands/roots.png",
+      "url": "https://www.roots-terapije.si/",
+      "colors": "mono"
+    },
+    {
+      "name": "PGD Ljubljana-Trnovo",
+      "logo": "/photos/brands/pgd-ljubljana-trnovo.png",
+      "url": "https://www.gasilcitrnovo.si/",
+      "colors": "mono"
+    },
+    {
+      "name": "OBSESSION",
+      "logo": "/photos/brands/0945825_pageLogo.webp",
+      "url": "https://www.obsession.si/si/",
+      "colors": "mono"
+    }
+  ]
 }
