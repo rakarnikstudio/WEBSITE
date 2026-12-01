@@ -2,6 +2,34 @@
   "items": [
     {
       "kind": "image",
+      "src": "/photos/untitled-02487.webp",
+      "cat": "portraits",
+      "title": "",
+      "cover": false
+    },
+    {
+      "kind": "image",
+      "src": "/photos/untitled-02473.webp",
+      "cat": "portraits",
+      "title": "",
+      "cover": false
+    },
+    {
+      "kind": "image",
+      "src": "/photos/untitled-02462.webp",
+      "cat": "portraits",
+      "title": "",
+      "cover": false
+    },
+    {
+      "kind": "image",
+      "src": "/photos/untitled-02466.webp",
+      "cat": "portraits",
+      "title": "",
+      "cover": false
+    },
+    {
+      "kind": "image",
       "src": "/photos/_DSC6972.webp",
       "cat": "sports",
       "title": "",
