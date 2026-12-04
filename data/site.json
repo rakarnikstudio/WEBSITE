@@ -2,6 +2,20 @@
   "items": [
     {
       "kind": "image",
+      "src": "/photos/untitled-07296.webp",
+      "cat": "portraits",
+      "title": "",
+      "cover": false
+    },
+    {
+      "kind": "image",
+      "src": "/photos/untitled-07271.webp",
+      "cat": "portraits",
+      "title": "",
+      "cover": false
+    },
+    {
+      "kind": "image",
       "src": "/photos/untitled-02487.webp",
       "cat": "portraits",
       "title": "",
