@@ -380,16 +380,6 @@
     },
     {
       "kind": "image",
-      "src": "/photos/portraits/portraits-03.jpg",
-      "cat": "portraits",
-      "title": "",
-      "cover": false,
-      "thumb": "/photos/thumbs/portraits/portraits-03.jpg",
-      "w": 3000,
-      "h": 4000
-    },
-    {
-      "kind": "image",
       "src": "/photos/automotive/automotive-05.jpg",
       "cat": "automotive",
       "title": "",
@@ -501,7 +491,7 @@
     {
       "kind": "image",
       "src": "/photos/portraits/portraits-13.jpg",
-      "cat": "portraits",
+      "cat": "lifestyle",
       "title": "",
       "cover": false,
       "thumb": "/photos/thumbs/portraits/portraits-13.jpg",
