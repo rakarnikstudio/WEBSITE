@@ -2,6 +2,34 @@
   "items": [
     {
       "kind": "image",
+      "src": "/photos/_DSC9303.webp",
+      "cat": "sports",
+      "title": "",
+      "cover": false
+    },
+    {
+      "kind": "image",
+      "src": "/photos/_F9A9325.webp",
+      "cat": "sports",
+      "title": "",
+      "cover": false
+    },
+    {
+      "kind": "image",
+      "src": "/photos/_DSC9576.webp",
+      "cat": "sports",
+      "title": "",
+      "cover": false
+    },
+    {
+      "kind": "image",
+      "src": "/photos/_F9A9478.webp",
+      "cat": "sports",
+      "title": "",
+      "cover": false
+    },
+    {
+      "kind": "image",
       "src": "/photos/Nik_Cimperman_Rakar_Sšof_Ljubljana_Cedevita_Olimpija_Crvena_Zvezda_Stožice120626_39.webp",
       "cat": "sports",
       "title": "",
